@@ -154,6 +154,8 @@ public class CalculatorUI {
             inputScreen.setText("0");
             selectedOperator = ' ';
             typedValue = 0;
+            go = true;
+            addToDisplay = true;
         });
 
         btnBack = createButton("<-", columns[1], rows[1]);
